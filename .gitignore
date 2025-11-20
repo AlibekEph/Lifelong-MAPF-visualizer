@@ -1,0 +1,12 @@
+# macOS cruft
+.DS_Store
+
+# build outputs
+obj/
+bin/*
+!bin/data/
+!bin/data/**
+
+# third-party SDK (downloaded locally)
+third_party/*
+!third_party/.gitkeep
